@@ -1183,6 +1183,8 @@ function updateBrightness() {
   if (!audioEl.paused) requestAnimationFrame(updateBrightness);
 }
 
+document.body.innerHTML = document.body.innerHTML.replaceAll('2027', (new Date().getFullYear() + 1).toString()).replaceAll('2026', (new Date().getFullYear()).toString())
+
 /* -----------------------------------------------------------------
    4️⃣ Hook into the <audio> play / pause / ended events
    ----------------------------------------------------------------- */
